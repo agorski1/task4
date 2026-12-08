@@ -1,0 +1,40 @@
+﻿2026-12-07T21:20:40.0845156Z Current runner version: '2.338.2'
+2026-12-07T21:20:40.0868235Z ##[group]Runner Image Provisioner
+2026-12-07T21:20:40.0869175Z Hosted Compute Agent
+2026-12-07T21:20:40.0869680Z Version: 20261111.635
+2026-12-07T21:20:40.0870198Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-07T21:20:40.0871060Z Build Date: 2026-11-11T01:49:01Z
+2026-12-07T21:20:40.0871619Z Worker ID: {fa684fde-2420-44e1-8d21-ab7c92be220a}
+2026-12-07T21:20:40.0872203Z Region: eastus2
+2026-12-07T21:20:40.0872743Z Cloud: Azure
+2026-12-07T21:20:40.0873182Z ##[endgroup]
+2026-12-07T21:20:40.0874654Z ##[group]Operating System
+2026-12-07T21:20:40.0875183Z Ubuntu
+2026-12-07T21:20:40.0875634Z 26.04.1
+2026-12-07T21:20:40.0876187Z LTS
+2026-12-07T21:20:40.0876610Z ##[endgroup]
+2026-12-07T21:20:40.0877084Z ##[group]Runner Image
+2026-12-07T21:20:40.0877593Z Image: ubuntu-26.04
+2026-12-07T21:20:40.0878089Z Version: 20261129.15.1
+2026-12-07T21:20:40.0879023Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-07T21:20:40.0880409Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-07T21:20:40.0881536Z ##[endgroup]
+2026-12-07T21:20:40.0882591Z ##[group]GITHUB_TOKEN Permissions
+2026-12-07T21:20:40.0884394Z Contents: read
+2026-12-07T21:20:40.0885293Z Metadata: read
+2026-12-07T21:20:40.0885808Z Packages: read
+2026-12-07T21:20:40.0886268Z ##[endgroup]
+2026-12-07T21:20:40.0888008Z Secret source: Actions
+2026-12-07T21:20:40.0888765Z Cache mode: write
+2026-12-07T21:20:40.0889391Z Prepare workflow directory
+2026-12-07T21:20:40.1162407Z Prepare all required actions
+2026-12-07T21:20:40.1218180Z Getting action download info
+2026-12-07T21:20:40.3104224Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-07T21:20:40.3867082Z Download action repository 'aquasecurity/trivy-action@master' (SHA:475ab18123c21804f6ef7a5d0f5c80d7f136cc78)
+2026-12-07T21:20:40.7592045Z Getting action download info
+2026-12-07T21:20:40.8499354Z Download action repository 'aquasecurity/setup-trivy@81e514348e19b6112ce2a7e3ecbafe19c1e1f567' (SHA:81e514348e19b6112ce2a7e3ecbafe19c1e1f567)
+2026-12-07T21:20:40.9364343Z Download action repository 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9' (SHA:55cc8345863c7cc4c66a329aec7e433d2d1c52a9)
+2026-12-07T21:20:41.2755585Z Getting action download info
+2026-12-07T21:20:41.3507225Z Download action repository 'actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb' (SHA:9255dc7a253b0ccc959486e2bca901246202afeb)
+2026-12-07T21:20:41.5483846Z Download action repository 'actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8' (SHA:8e8c483db84b4bee98b60c0593521ed34d9990e8)
+2026-12-07T21:20:41.6820069Z Complete job name: security-tests

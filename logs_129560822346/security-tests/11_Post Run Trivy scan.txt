@@ -1,0 +1,15 @@
+﻿2026-12-07T21:22:16.3736451Z Post job cleanup.
+2026-12-07T21:22:16.3739766Z ##[start-action display=Restore DB from cache;id=__29915a9b-74ae-4c2a-a7db-f24e0dc9a43b.__actions_cache]
+2026-12-07T21:22:16.3767430Z Post job cleanup.
+2026-12-07T21:22:16.4887935Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/task4/task4 --files-from manifest.txt --use-compress-program zstdmt
+2026-12-07T21:22:23.3303154Z Sent 402653184 of 1081544863 (37.2%), 384.0 MBs/sec
+2026-12-07T21:22:24.3291979Z Sent 947327135 of 1081544863 (87.6%), 451.5 MBs/sec
+2026-12-07T21:22:24.8339665Z Sent 1081544863 of 1081544863 (100.0%), 411.6 MBs/sec
+2026-12-07T21:22:25.0388899Z Cache saved with key: cache-trivy-2026-12-07
+2026-12-07T21:22:25.0482655Z ##[end-action id=__29915a9b-74ae-4c2a-a7db-f24e0dc9a43b.__actions_cache;outcome=success;conclusion=success;duration_ms=8674]
+2026-12-07T21:22:25.0485169Z ##[start-action display=Install Trivy;id=__29915a9b-74ae-4c2a-a7db-f24e0dc9a43b.__aquasecurity_setup-trivy]
+2026-12-07T21:22:25.0599800Z Post job cleanup.
+2026-12-07T21:22:25.0603679Z ##[start-action display=Checkout install script;id=__29915a9b-74ae-4c2a-a7db-f24e0dc9a43b.__aquasecurity_setup-trivy.__actions_checkout]
+2026-12-07T21:22:25.0675169Z Post job cleanup.
+2026-12-07T21:22:25.1406400Z ##[end-action id=__29915a9b-74ae-4c2a-a7db-f24e0dc9a43b.__aquasecurity_setup-trivy.__actions_checkout;outcome=success;conclusion=success;duration_ms=80]
+2026-12-07T21:22:25.1411962Z ##[end-action id=__29915a9b-74ae-4c2a-a7db-f24e0dc9a43b.__aquasecurity_setup-trivy;outcome=success;conclusion=success;duration_ms=92]
